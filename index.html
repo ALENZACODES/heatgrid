@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HEATGRID · a neon getaway where the cops think for themselves</title>
+<meta name="description" content="A neon top-down getaway game. Your fixer plans the jobs, and a squad of thinking cops predicts your route and gets there first.">
+<meta property="og:title" content="HEATGRID">
+<meta property="og:description" content="A neon getaway where the cops think for themselves.">
+<meta property="og:image" content="assets/og.png">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="seedTag"></div>
+
+<section class="screen" id="title">
+  <div class="logo" data-text="HEATGRID">HEATGRID</div>
+  <p class="tag">A neon getaway where the cops think for themselves.</p>
+  <div class="buttons">
+    <button id="play" class="big">PLAY THE DAILY CITY</button>
+    <button id="random">RANDOM CITY</button>
+    <button id="howBtn">HOW TO PLAY</button>
+    <button id="setBtn">SETTINGS</button>
+    <button id="muteBtn">SOUND ON</button>
+  </div>
+  <div id="cast"></div>
+  <p class="foot">WASD or arrows to drive · SPACE to drift · M shows what the agents are thinking · gamepad works too</p>
+</section>
+
+<section class="screen hidden" id="how">
+  <div class="panel">
+    <h2>HOW TO PLAY</h2>
+    <ul>
+      <li><b>Drive</b> with WASD or the arrow keys. Hold <b>SPACE</b> to drift. A gamepad works (right trigger, left stick, B to drift).</li>
+      <li><b>JUNO</b>, your fixer, hands you jobs: drop-offs, checkpoint runs, hot cargo and heat shakes. Beat the clock to get paid. Three missed jobs and she cuts you loose.</li>
+      <li><b>HEAT</b> rises when you work, ram cops or speed past a patrol. More heat means more units and smarter tactics.</li>
+      <li><b>MAVEN</b> runs the cops. It guesses where you are going and sends <b>VIPER</b> ahead to cut you off, <b>BRICK</b> to drop barriers and <b>OWL</b> to watch from the sky, while <b>HOUND</b> stays on your bumper.</li>
+      <li>Break line of sight for 10 seconds and the heat drops one level. Alleys, parks and the beach are your friends.</li>
+      <li>If the cops box you in while you are slow, the <b>BUST</b> meter fills. Keep moving.</li>
+      <li>Press <b>M</b> to see the agents' plans on the map: MAVEN's predicted route in red, interceptor targets as crosshairs, JUNO's route in blue.</li>
+      <li>Drifts and near misses build your combo, which multiplies job pay.</li>
+    </ul>
+    <button id="howBack">BACK</button>
+  </div>
+</section>
+
+<section class="screen hidden" id="settings">
+  <div class="panel">
+    <h2>LIVE MODEL (OPTIONAL)</h2>
+    <p>HEATGRID plays fully offline. MAVEN and JUNO use built-in planners. If you have your own free key for Gemini or OpenRouter, MAVEN can also ask a live model to pick its doctrine and talk on the radio, and JUNO can write fresh briefings. The key stays in this browser only and goes straight to the provider.</p>
+    <label>Provider <select id="prov"><option value="gemini">Google Gemini</option><option value="openrouter">OpenRouter</option></select></label>
+    <label>Key <input id="key" type="password" autocomplete="off" placeholder="paste your own key"></label>
+    <label>Model (optional) <input id="model" placeholder="gemini-2.5-flash or an OpenRouter free model"></label>
+    <div class="row"><button id="setTest">TEST</button><button id="setSave" class="big">SAVE</button><button id="setClear">REMOVE KEY</button></div>
+    <p id="testOut"></p>
+  </div>
+</section>
+
+<section class="screen hidden" id="paused"><div class="panel"><h2>PAUSED</h2><p>P or ESC to resume · R to restart</p></div></section>
+
+<section class="screen hidden" id="over">
+  <div class="panel wide">
+    <h2 id="overReason"></h2>
+    <div id="overStats"></div>
+    <p id="overMaven"></p>
+    <div class="row"><button id="again" class="big">ONE MORE RUN</button><button id="toTitle">TITLE</button></div>
+  </div>
+</section>
+
+<div id="touch">
+  <div class="pad left"><button data-touch="left">◀</button><button data-touch="right">▶</button></div>
+  <div class="pad right"><button data-touch="drift">DRIFT</button><button data-touch="brake">▼</button><button data-touch="gas">▲</button></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

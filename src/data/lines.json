@@ -1,0 +1,170 @@
+{
+  "_meta": {
+    "tool": "tools/forge-lines.mjs",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "date": "2026-12-14",
+    "note": "Lines are checked for length, placeholders and banned words before they are saved.",
+    "kept": 105,
+    "dropped": 0
+  },
+  "JUNO": {
+    "brief_drop": [
+      "Package waiting at {pickup}. Deliver to {drop} before time runs out.",
+      "Grab the package in {pickupDistrict}, drop it at {dropDistrict} clean.",
+      "{pickup} has the goods. Route to {drop} and stay fast.",
+      "{pickupDistrict} pickup, {dropDistrict} drop. Keep it tight, neon streets watch.",
+      "Speed from {pickup} to {drop}. Clock is ticking, make it count."
+    ],
+    "brief_hot": [
+      "Hot cargo at {pickupDistrict}. Drop it at {drop}, MAVEN watches.",
+      "{pickupDistrict} pickup. Heat trails to {drop} all the way.",
+      "{pickupDistrict} has the hot stuff. Get to {drop} before they catch you.",
+      "{pickupDistrict} start, {drop} end. Stay invisible, cargo is hot.",
+      "Touch it at {pickupDistrict}, vanish at {drop}. MAVEN's watching every turn."
+    ],
+    "brief_run": [
+      "Three checkpoints in sequence. Hit them all before the timer expires.",
+      "Route drawn through the best corners. Style and speed decide your win.",
+      "Checkpoints three, in order. Master the corners, beat the clock.",
+      "I plotted the fast line. Hit all three, show me your drifting skill.",
+      "Checkpoint run. Three targets, perfect timing, style counts."
+    ],
+    "brief_shake": [
+      "Lose them for {need} secs. Alleys and neon walls block their sight.",
+      "Sight broken for {need} secs. Coast through parks, beach, anything that hides you.",
+      "For {need} seconds, vanish. Back alleys, piers, coastal maze saves you.",
+      "Break sight for {need} seconds. Job pays if you disappear quick.",
+      "{need} seconds of quiet. Parks, alleys, beach,anything breaks their view."
+    ],
+    "success": [
+      "Paid. Smooth driving. Bonus for style and speed.",
+      "Clean run. Cash deposited. Keep the night going.",
+      "That is why I call you first. Great behind the wheel.",
+      "Money's in. No heat. Ready for the next job.",
+      "Job done. Neon streets remember. Next gig awaits."
+    ],
+    "fail": [
+      "Strike two. Too slow. Client remembers the miss.",
+      "Missed deadline. Record takes a hit. Do not fail again.",
+      "Too late. Client gone. Strike on your file.",
+      "Fail state. Record updated. Do not test me twice.",
+      "Slow run. Strike noted. Keep it clean next time."
+    ],
+    "calm": [
+      "Breathe. Heat is down. Coast until we regroup.",
+      "Quiet night. Lap the block. Heat fades, we pivot.",
+      "Breathe easy. Heat cleared. Take a spin, we talk later.",
+      "Heat is off. Cruise the pier. Relax, then next job drops.",
+      "Steady now. Heat gone. Lap it off, we recalibrate."
+    ]
+  },
+  "MAVEN": {
+    "spotted": [
+      "All units, target spotted at {street}. Maintaining visual pursuit.",
+      "Got eyes on the runner in {district}. Closing the net now.",
+      "Target visible at {street}. Coordinating intercept vectors.",
+      "Suspect moving through {district}. Locking down exits.",
+      "Eyes on prize at {street}. Sending backup immediate."
+    ],
+    "lost": [
+      "Lost visual. Fan out from {street}. Search widening.",
+      "Target dark. Search the last known in {district}.",
+      "Signal lost. Fan out from {street}. Grid search expanding now.",
+      "No contact. Searching last known in {district}.",
+      "Visual lost. Fan out from {street}. Covering all exits."
+    ],
+    "predict": [
+      "Runner targeting {district}. Intercept before exit ramp.",
+      "Course set for {district}. All units drop back and flank.",
+      "Predicted route hits {district}. Stop them at the junction.",
+      "They're heading to {district}. Box them in at the overpass.",
+      "Route maps to {district}. Pre-position units at the bridge."
+    ],
+    "doctrine_PRESSURE": [
+      "Doctrine: pressure. Stay on their rear bumper.",
+      "Maintain pressure. Force mistakes ahead.",
+      "Keep close. Push them into errors.",
+      "Doctrine: pressure. No room to breathe.",
+      "Apply pressure. Make them crash soon."
+    ],
+    "doctrine_NET": [
+      "Doctrine: net. Vipers block, Hound traps.",
+      "Spread out. Seal off all routes.",
+      "Net tightening. Cut escape paths now.",
+      "Doctrine: net. Coordinate cross-streets.",
+      "Vipers push. Hound blocks exits."
+    ],
+    "doctrine_AMBUSH": [
+      "Doctrine: ambush. Waiting at the intersection.",
+      "Lure them in. Trigger the trap now.",
+      "Doctrine: ambush. Hold the position tight.",
+      "Set the trap. Let them drive into it.",
+      "Ambush set. Wait for target arrival."
+    ],
+    "recall": [
+      "Heat dropping. Units return to base now.",
+      "Stand down. Chill out, pursuit over.",
+      "Signal calm. All units revert patrol.",
+      "Recall active. Disengage and withdraw.",
+      "Wind down. Units heading home."
+    ]
+  },
+  "HOUND": {
+    "chase": [
+      "On your tail, neon phantasm!",
+      "Close enough to ram, runner!",
+      "I see your lights fade fast.",
+      "Ram pressure closing in!",
+      "No fish escape my net!"
+    ],
+    "hit": [
+      "Contact! Solid impact!",
+      "Felt that? You're slow!",
+      "One ram, runner down.",
+      "Rams hit hard, yeah!",
+      "That stung, coast rat!"
+    ]
+  },
+  "VIPER": {
+    "intercept": [
+      "Cutting {street} short, ETA {eta} ahead.",
+      "Shortcut taken at {street}. ETA {eta} seconds.",
+      "Setting trap at {street}. ETA {eta} clear.",
+      "Through {street} I fly. ETA {eta} to intercept.",
+      "On {street} now. ETA {eta} seconds ahead."
+    ],
+    "ambush": [
+      "Holding drop in {district}. Ready for pursuit.",
+      "Parked and ready at {street}. Watch the road.",
+      "{district} sector locked. Ambush at {street}.",
+      "{street} is the lure. Holding in {district}.",
+      "Silent at {street}. Code {district} active."
+    ]
+  },
+  "BRICK": {
+    "block": [
+      "Barrier rising on {street}. Stay alert.",
+      "Steel plates at {street}. Don't test it.",
+      "Corner brick at {street}. Slow down now.",
+      "Wall dropping on {street}. Clear the path.",
+      "Barricade set at {street}. Good luck crossing."
+    ]
+  },
+  "OWL": {
+    "eyes": [
+      "Sky eye on {district}. Position painted.",
+      "Over {district}. Target confirmed.",
+      "Rooftop sweep {district}. Ghost detected.",
+      "Signal bright {district}. Drone eye open.",
+      "Vector set {district}. Pursuit engaged."
+    ],
+    "search": [
+      "Sweeping {district}. Grid search active.",
+      "Search lights {district}. Nothing moving.",
+      "Circle wide {district}. Scanner off.",
+      "Spiral up {district}. No contacts.",
+      "Deep scan {district}. Static only."
+    ]
+  }
+}
