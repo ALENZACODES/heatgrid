@@ -2,7 +2,7 @@
 
 <h1 align="center">HEATGRID</h1>
 <p align="center"><b>A neon getaway where the cops think for themselves.</b><br>
-<a href="https://alenzacodes.github.io/heatgrid/"><b>▶ Play in your browser</b></a> · free, no install, no account, no key needed</p>
+<a href="https://alenza.dev/heatgrid/"><b>▶ Play in your browser</b></a> · free, no install, no account, no key needed</p>
 
 HEATGRID is a top-down arcade driving game set in a made-up coastal city at night. You drive jobs for **JUNO**, a fixer who plans each one on the fly. Against you is **MAVEN**, a dispatch brain that predicts where you are going and sends its squad there first:
 
@@ -85,7 +85,7 @@ tools/         forge-lines.mjs
 
 | Tool or model | What it did |
 |---|---|
-| Plain JavaScript and Canvas 2D | The whole game. No engine, no libraries, no image or audio files. |
+| Plain JavaScript and Canvas 2D | The whole game. No engine, no libraries, no sprite or sound files. |
 | A*, breadth-first search, utility scoring (own code) | MAVEN's route prediction, interception and doctrine; JUNO's job planning. These run offline in every game. |
 | Gemini API or OpenRouter (optional, player's own key) | Live doctrine choice and radio lines for MAVEN, briefings for JUNO. |
 | OpenRouter free model nvidia/nemotron-3.5-lightning:free | Wrote 105 extra radio lines at build time through tools/forge-lines.mjs. The script rejects lines that are too long, use unknown placeholders or mention real places or other games. |
