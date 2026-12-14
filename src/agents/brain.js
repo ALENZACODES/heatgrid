@@ -32,7 +32,7 @@ export class Brain {
         const r = await fetch("https://openrouter.ai/api/v1/chat/completions", {
           method: "POST", signal: ctrl.signal,
           headers: { "Content-Type": "application/json", Authorization: "Bearer " + key, "X-Title": "HEATGRID" },
-          body: JSON.stringify({ model: model || "nvidia/nemotron-3.5-lightning:free", temperature: 0.9, max_tokens: 200, messages: [{ role: "system", content: system }, { role: "user", content: user }] }),
+          body: JSON.stringify({ model: model || "nvidia/nemotron-3.5-lightning:free", temperature: 0.9, max_tokens: 200, reasoning: { enabled: false }, messages: [{ role: "system", content: system }, { role: "user", content: user }] }),
         });
         if (!r.ok) throw new Error("http " + r.status);
         const d = await r.json();
